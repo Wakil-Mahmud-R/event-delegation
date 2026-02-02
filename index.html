@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+<div id="common-class-id">
+  <button class="common-btn">this is button1</button>
+  <button class="common-btn">this is button2</button>
+  <button class="common-btn">this is button3</button>
+</div>
+
+
+<p id="output"></p>
+
+
+<!-- one listener for all -->
+<script>
+  document.getElementById("common-class-id").addEventListener("click", (e)=> {
+    if(e.target.classList.contains("common-btn")){
+      document.getElementById("output").innerText = "you clicked" + e.target.innerText;
+    }
+  })
+</script>
+
+
+</body>
+</html>
